@@ -1,0 +1,156 @@
+﻿<Window x:Class="ПР_6___1_версия.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ПР_6___1_версия"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="510" Width="1270">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20"></RowDefinition>
+            <RowDefinition Height="90"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            
+
+
+        </Grid.RowDefinitions>
+        <Menu>
+            <MenuItem Header="Файл">
+                <MenuItem Header="Выход" Click="btnExit_Click"></MenuItem>
+            </MenuItem>
+            <MenuItem Header="Действия">
+                <MenuItem Header="Инфа об автомобиле" Click="btnShowInfo_Click"></MenuItem>
+                <MenuItem Header="Очистить результат" Click="btnClear_Click"></MenuItem>
+                <MenuItem Header="Создать" Click="btnCreate_Click"></MenuItem>
+                <MenuItem Header="Установить только марку" Click="btnSetBrand_Click"></MenuItem>
+                <MenuItem Header="Установить марку и кол/во цилиндров" Click="btnSetBrandCylinders_Click"></MenuItem>
+                <MenuItem Header="Установить все параметры" Click="btnSetAll_Click"></MenuItem>
+                <MenuItem Header="Установить кол/во цилиндров и мощность" Click="btnSetCylindersPower_Click"></MenuItem>
+                <MenuItem Header="Создать авто по умолчанию" Click="btnCreateDefault_Click"></MenuItem>
+                <MenuItem Header="Очистить марку" Click="btnCleartbBrand_Click"></MenuItem>
+                <MenuItem Header="Очистить цилиндры" Click="btnCleartbCylinders_Click"></MenuItem>
+                <MenuItem Header="Очистить мощность" Click="btnCleartbPower_Click"></MenuItem>
+            </MenuItem>
+            <MenuItem Header="Справочная информация">
+                <MenuItem Header="О программе" Click="btnAbout_Click"></MenuItem>
+            </MenuItem>
+
+        </Menu>
+        <TextBox x:Name="tbresult" Margin="10" Grid.Row="1" IsReadOnly="True" ></TextBox>
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="270"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid Grid.Column="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    
+                </Grid.RowDefinitions>
+                <Button x:Name="btnShowInfo" Content="Показать информацию" Margin="10" Click="btnShowInfo_Click"></Button>
+                <Button x:Name="btnAbout" Content="О программе" Margin="10" Grid.Row="1" Click="btnAbout_Click"></Button>
+                <Button x:Name="btnExit"  Content="Выход" Margin="10" Grid.Row="2" Click="btnExit_Click" ></Button>
+                <Button Content="Очистить все" Margin="10" Grid.Row="3" Click="btnClear_Click" ></Button>
+                <Button Content="Создать 1 грузовик" Margin="10" Grid.Row="4" Click="btnCreate_Click"></Button>
+                <Label Content="Грузоподъемность 2 авто-" VerticalAlignment="Center" FontSize="14" Grid.Row="5" Margin="10"></Label>
+            </Grid>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Label  Content="Марка 1 грузовика" FontSize="14"></Label>
+                <Label Content="Число цилиндров 1 грузовика" FontSize="14" Grid.Row="2"></Label>
+                <Label Content="Мощность 1 грузовика" FontSize="14" Grid.Row="4"></Label>
+                <TextBox  x:Name="tbinputbrand1" Grid.Row="1" Margin="5"></TextBox>
+                <TextBox  x:Name="tbinputcylinders1" Grid.Row="3" Margin="5"></TextBox>
+                <TextBox  x:Name="tbinputpower1" Grid.Row="5" Margin="5"></TextBox>
+                <Label Content="Грузоподъемность 1 авто-" VerticalAlignment="Center" Grid.Row="6" FontSize="14"></Label>
+            </Grid>
+            <Grid Grid.Column="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Label Content="Марка 2 грузовика" FontSize="14"></Label>
+                <Label Content="Число цилиндров 2 грузовика" FontSize="14" Grid.Row="2"></Label>
+                <Label Content="Мощность 2 грузовика" FontSize="14" Grid.Row="4"></Label>
+                <TextBox x:Name="tbinputbrand2" Grid.Row="1" Margin="5"></TextBox>
+                <TextBox x:Name="tbunputcylinders2" Grid.Row="3" Margin="5"></TextBox>
+                <TextBox x:Name="tbinputpower2" Grid.Row="5" Margin="5"></TextBox>
+                <TextBox x:Name="tbinputcapacitycar1"  Grid.Row="6" Margin="5"></TextBox>
+
+
+            </Grid>
+            <Grid Grid.Column="3">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Button x:Name="btnSetBrand" Content="Установить только марки" Click="btnSetBrand_Click" Margin="10"></Button>
+                <Button x:Name="btnSetBrandCylinders" Content="Установить марки и кол/во цилиндров" Click="btnSetBrandCylinders_Click" Margin="10"  Grid.Row="1"></Button>
+                <Button x:Name="btnSetAll" Content="Установить все параметры" Click="btnSetAll_Click" Margin="10" Grid.Row="2"></Button>
+                <Button x:Name="btnSetCylindersPower" Content="Установить кол/во цилиндров и мощность" Margin="10" Grid.Row="3" Click="btnSetCylindersPower_Click"></Button>
+                <Button x:Name="btnCreateDefault" Content="Создать грузовик по умолчанию" Margin="10" Grid.Row="4" Click="btnCreateDefault_Click"></Button>
+                <TextBox x:Name="tbinputcapacitycar2" Margin="30,10" Grid.Row="5"></TextBox> 
+            </Grid>
+            <Grid Grid.Column="4">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Button x:Name="btnCleartbBrand" Content="Очистить марки" Margin="10" Click="btnCleartbBrand_Click"></Button>
+                <Button x:Name="btnCleartbCylinders" Content="Очистить цилиндры" Margin="10" Grid.Row="1" Click="btnCleartbCylinders_Click"></Button>
+                <Button x:Name="btnCleartbPower" Content="Очистить мощности" Margin="10" Grid.Row="2" Click="btnCleartbPower_Click"></Button>
+                <Button x:Name="btnCreateCar2" Content="Cоздать 2 грузовик" Margin="10" Grid.Row="4" Click="btnCreateCar2_Click"></Button>
+                <Button x:Name="btnincrease" Content="Увел мощность 1 грузовика" Margin="10" Grid.Row="3" Click="btnincrease_Click"></Button>
+            </Grid>
+            <Grid Grid.Column="5">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Button x:Name="btnincrease2" Content="Увел мощность 2 грузовика" Margin="10" Grid.Row="3" Click="btnincrease2_Click"></Button>
+                <Button x:Name="btnincreaseall" Content="Увел мощности двух грузовиков" Margin="10" Grid.Row="4" Click="btnincreaseall_Click"></Button>
+                <Button x:Name="btncompare" Content="Сравнение грузовиков" Margin="10" Grid.Row="2" Click="btncompare_Click"></Button>
+                <Button x:Name="btnClearCapacytis" Content="Очистить грузоподъемности" Margin="10" Grid.Row="1" Click="btnClearCapacytis_Click"></Button>
+                <Button x:Name="btnSetCapacity" Content="Установить грузоподъемности" Margin="10" Click="btnSetCapacity_Click"></Button> 
+            </Grid>
+
+        </Grid>
+
+
+    </Grid>
+</Window>
